@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-300;
+    font-feature-settings: "tnum" on, "lnum" on;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-zinc-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-800 rounded-none hover:bg-zinc-700;
+  }
+}
+
+.prose h2 {
+  @apply text-white text-2xl font-bold flex items-center gap-2 mb-2;
+}
+
+.prose h3 {
+  @apply text-xs font-bold text-zinc-500 uppercase tracking-widest mb-3 mt-6;
+}
+
+.prose p {
+  @apply text-lg leading-relaxed text-zinc-400 mb-6 italic;
+}
+
+.prose ul {
+  @apply space-y-1 font-mono text-sm bg-zinc-900/40 border border-zinc-800 rounded p-4 mb-6;
+}
+
+.prose li {
+  @apply flex gap-2 items-start;
+}
+
+.prose hr {
+  @apply border-zinc-800 my-8;
+}
